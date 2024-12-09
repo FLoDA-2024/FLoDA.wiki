@@ -40,6 +40,8 @@ Zehetmair, Swen: Zur Kommunikation von Risiken. Eine Studie über soziale System
 5. Mendel, Gideon: A DROWNING WORLD: A Photo Essay and Commentary https://www.pbs.org/wgbh/molecule-that-made-us/home/features/drowning-world/.
 ## Abbreviations
 ## Glossary
-
+* Environmental history
+* Visual storytelling
+* Corpus linguistics
 
 
