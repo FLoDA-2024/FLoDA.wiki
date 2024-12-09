@@ -17,6 +17,14 @@ Results will be presented through interactive visualizations, providing a resour
 ## Projektorganisation
 ## Situationsanalyse / IST-Zustand
 ## Team Members
+<b id="docs-internal-guid-b8b87068-7fff-43a9-8f75-113b17201478" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
+Last name | First name | m/f | degree
+-- | -- | -- | --
+Gollner | Lisa | f | Dr.phil.
+Schaaf | Thea | f | BSc. MSc.
+Kleinsasser | Anna | f | BA. MA.
+
+</div></b>
 
 ## Host Institutions
 * 1. Karl-Franzens-Universität Graz, Department of Digital Humanities (formerly the Institute Centre for Information Modeling - Austrian Centre for Digital Humanities)
@@ -39,6 +47,10 @@ Zehetmair, Swen: Zur Kommunikation von Risiken. Eine Studie über soziale System
 4. Bruns, A., Burgess, J., Crawford, K. & Shaw, F. (2012). #qldfloods and @QPSMedia: Crisis Communication on Twitter in the 2011 South East Queensland Floods. Brisbane: ARC Centre of Excellence for Creative Industries and Innovation.
 5. Mendel, Gideon: A DROWNING WORLD: A Photo Essay and Commentary https://www.pbs.org/wgbh/molecule-that-made-us/home/features/drowning-world/.
 ## Abbreviations
+* DH ...
+* NLP ...
+* NER ...
+
 ## Glossary
 * Environmental history
 * Visual storytelling
