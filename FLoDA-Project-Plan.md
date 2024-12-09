@@ -17,12 +17,12 @@ Results will be presented through interactive visualizations, providing a resour
 ## Projektorganisation
 ## Situationsanalyse / IST-Zustand
 ## Team Members
-<b id="docs-internal-guid-b8b87068-7fff-43a9-8f75-113b17201478" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
-Last name | First name | m/f | degree
--- | -- | -- | --
-Gollner | Lisa | f | Dr.phil.
-Schaaf | Thea | f | BSc. MSc.
-Kleinsasser | Anna | f | BA. MA.
+<b id="docs-internal-guid-51d798ac-7fff-b4eb-a4a3-e03b1b240cee" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
+  | Last name | First name | m/f | degree | Position | Role
+-- | -- | -- | -- | -- | -- | --
+1 | Gollner | Lisa | f | Dr.phil. | Postdoc | project lead, digital research coordination
+2 | Schaaf | Thea | f | BSc. MSc. | Praedoc | database management, visualization development
+2 | Kleinsasser | Anna | f | BA. MA. | Praedoc | corpus linguistics, named entity recognition, keyword analysis
 
 </div></b>
 
