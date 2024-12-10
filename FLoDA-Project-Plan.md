@@ -42,7 +42,8 @@ The existing corpus of media reports on the Lower Austria flooding presents a un
 ## Visual Model of Structural Project Plan
 ## Rough Risk Assessment of the Tasks or Identification of Critical Tasks and Possible Alternatives
 # Schedule
-## Timeline and Dependencies of Working Packages
+## Timeline of Working Packages
+see [gantt.png](https://github.com/FLoDA-2024/FLoDA/blob/main/FLoDA_gantt.png) 
 ## Visual model
 ## Critical Deadlines
 # Appendix
